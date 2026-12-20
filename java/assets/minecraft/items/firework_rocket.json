@@ -21,6 +21,7 @@
     "fallback": {
       "type": "minecraft:model",
       "model": "minecraft:item/firework_rocket"
-    }
+    },
+    "index": 0
   }
 }

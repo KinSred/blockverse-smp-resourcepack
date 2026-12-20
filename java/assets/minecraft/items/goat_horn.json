@@ -37,6 +37,7 @@
         "type": "minecraft:model",
         "model": "minecraft:item/goat_horn"
       }
-    }
+    },
+    "index": 0
   }
 }

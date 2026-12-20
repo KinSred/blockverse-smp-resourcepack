@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "blockverse:hanh_gia_dien_da"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "blockverse:hanh_gia_dien_da"
+      }
+    ]
+  }
+}

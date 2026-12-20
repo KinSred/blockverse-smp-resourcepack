@@ -1,12 +1,5 @@
-# BlockVerse SMP Resource Pack v1.2.1 Checksums
-# Generated: 2026-12-21
-
-blockverse-ranks-java.zip
-  SIZE:   81729 bytes
-  SHA-1:  84d2fd048316860e42e4bd9a8c7a4426a5f6f941
-  SHA-256: 9ece0450e9c0c1a1ab388745b52f5093c11822fe347feccfb18956e9dfceadad
-
-blockverse-ranks-bedrock.mcpack
-  SIZE:   15324 bytes
-  SHA-1:  47e5a180e51bb199644a70902c5f3149c37af48c
-  SHA-256: 130989de57d321027e74a7b2f4e46b55495e1f820b26d0616a92b35fbaeb6e41
+# BlockVerse SMP Resource Pack v1.3.0 Checksums
+# Generated: 2026-12-21T04:16:18.0316619+07:00
+blockverse-ranks-java.zip | 194577 bytes | SHA-1: a7fac679ce1c623ffcfd7a6b380aff2c3016d581 | SHA-256: 6b0f276ef64326dacae7547235ee259a7f9943ca4a8b71e57cc7f91cedbb60ca
+BlockVerse_ResourcePack_v1.3.0.zip | 194577 bytes | SHA-1: a7fac679ce1c623ffcfd7a6b380aff2c3016d581 | SHA-256: 6b0f276ef64326dacae7547235ee259a7f9943ca4a8b71e57cc7f91cedbb60ca
+blockverse-ranks-bedrock.mcpack | 15324 bytes | SHA-1: 47e5a180e51bb199644a70902c5f3149c37af48c | SHA-256: 130989de57d321027e74a7b2f4e46b55495e1f820b26d0616a92b35fbaeb6e41

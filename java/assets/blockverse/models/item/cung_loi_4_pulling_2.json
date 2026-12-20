@@ -1,0 +1,6 @@
+{
+  "parent": "blockverse:item/cung_loi_4",
+  "textures": {
+    "layer0": "blockverse:item/cung_loi_4_pulling_2"
+  }
+}

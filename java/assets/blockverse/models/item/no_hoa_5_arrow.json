@@ -1,0 +1,6 @@
+{
+  "parent": "blockverse:item/no_hoa_5",
+  "textures": {
+    "layer0": "blockverse:item/no_hoa_5_arrow"
+  }
+}

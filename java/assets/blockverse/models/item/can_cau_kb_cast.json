@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "blockverse:item/can_cau_kb_cast"
+  }
+}

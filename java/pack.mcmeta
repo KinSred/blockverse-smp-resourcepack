@@ -2,9 +2,9 @@
   "pack": {
     "pack_format": 46,
     "supported_formats": {
-      "min_inclusive": 34,
+      "min_inclusive": 46,
       "max_inclusive": 99
     },
-    "description": "BlockVerse SMP Official Pack v1.2.1 — Animated Sparkle Ranks, 3D Logo & 20 Items"
+    "description": "BlockVerse SMP Official Pack v1.3.0 — 93 Custom Items, 4 Armor Sets, Animated Ranks & 3D Logo"
   }
 }

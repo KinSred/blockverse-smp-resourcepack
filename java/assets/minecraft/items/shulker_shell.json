@@ -21,6 +21,7 @@
     "fallback": {
       "type": "minecraft:model",
       "model": "minecraft:item/shulker_shell"
-    }
+    },
+    "index": 0
   }
 }

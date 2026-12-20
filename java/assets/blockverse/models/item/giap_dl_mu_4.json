@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "blockverse:item/giap_dl_mu_4"
+  }
+}
