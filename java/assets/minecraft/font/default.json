@@ -255,8 +255,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:font/banner/blockverse_logo.png",
-      "ascent": 20,
-      "height": 24,
+      "ascent": 28,
+      "height": 36,
       "chars": [
         ""
       ]

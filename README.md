@@ -18,7 +18,7 @@ Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong
   - Chiều cao đồng nhất **`13px`** (`height: 9`, `ascent: 8` trên Java) — **không dính dòng chat**, không cắt viền trên điện thoại.
   - Phối màu tăng tương phản ban ngày (chữ trắng + bóng đổ đậm trên `VIP`, `VIP+`, `KING`, `MOD`, `ADMIN`, `OWNER`).
 - **TAB Header Logo Banner (`U+E030`):**
-  - Logo pixel-art `BLOCKVERSE SMP` cỡ `196×26px` (`height: 24`, `ascent: 20` trên Java) hiển thị ngay đầu bảng TAB; trên Bedrock hiển thị huy hiệu vuông `16×16` sắc nét không bị kéo dãn.
+  - Logo 3D nổi khối `BLOCKVERSE SMP` cỡ `216×56px` (`height: 36`, `ascent: 28` trên Java, tạo khối đổ bóng 3D cao thấp + khung `✦ SMP ✦` nổi phía dưới, nền trong suốt); trên Bedrock hiển thị huy hiệu vuông `16×16` sắc nét không bị kéo dãn.
 - **19 Icon UI & Danh Hiệu Pixel-Art:**
   - **8 icon lõi (`U+E010–U+E017`):** `Xu`, `Tiền ($)`, `Claim`, `PvP`, và 4 biểu tượng `Tứ Cổ Hội` (`Điền Dã`, `Dung Lô`, `Tuần Đêm`, `Khảo Cổ`).
   - **8 icon HUD (`U+E018–U+E01F`):** `Đồng Hồ`, `Online`, `Ping`, `Tim`, `Đầu Lâu`, `Cúp Top`, `Mic Voice Chat`, `Hộp Quà`.
@@ -79,7 +79,7 @@ Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong
 | **Tag Đồng Hành** | `U+E020` | `\uE020` | `icons/tag_donghanh.png` | `11×9` |
 | **Tag Khai Quốc** | `U+E021` | `\uE021` | `icons/tag_khaiquoc.png` | `11×9` |
 | **Tag Chiến Thần** | `U+E022` | `\uE022` | `icons/tag_chienthan.png` | `11×9` |
-| **TAB Logo Banner** | `U+E030` | `\uE030` | `banner/blockverse_logo.png` | `196×26` |
+| **TAB Logo Banner** | `U+E030` | `\uE030` | `banner/blockverse_logo.png` | `216×56` |
 
 ### 4. 20 Texture Vật Phẩm Custom (`custom_model_data`)
 
@@ -150,10 +150,10 @@ Tải URL trực tiếp từ mục **Releases** (`v1.1.0`) và điền cùng mã
 
 ```properties
 require-resource-pack=true
-resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.1.0/blockverse-ranks-java.zip
-resource-pack-sha1=9bd661d7d52eb0a396b4e4338fe50272925bf4e7
-resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1100
-resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~40 KB) để hiển thị huy hiệu Rank, Logo, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
+resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.1.1/blockverse-ranks-java.zip
+resource-pack-sha1=df4df4e634142fa5abb79cce64746a6678a0bba6
+resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1101
+resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~41 KB) để hiển thị huy hiệu Rank, Logo 3D, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
 ```
 
 > Lưu ý: Thay đổi trong `server.properties` có hiệu lực sau khi **restart** server Paper. Đổi `resource-pack-id` khi nâng cấp giúp client tự làm mới cache sạch sẽ.
@@ -169,6 +169,9 @@ resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu
 ---
 
 ## Lịch sử phiên bản
+
+### `v1.1.1` (21/12/2026)
+- Nâng cấp **TAB Logo Banner (`U+E030`)** sang dạng **chữ 3D nổi khối cao thấp** (`216×56px`, `height: 36, ascent: 28`), bỏ khung hộp tối cũ để nổi trực tiếp với nền trong suốt và khung `✦ SMP ✦` nổi phía dưới.
 
 ### `v1.1.0` (21/12/2026)
 - Thêm **TAB Header Logo Banner pixel-art** (`U+E030`, `196×26px` Java / `16×16` crest Bedrock).
