@@ -6,3 +6,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | :--- | :--- | :--- | :--- |
 | 2026-12-20 16:32:08 | [`v1.0.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.0.0) | BlockVerse SMP Resource Pack v1.0.0 | `blockverse-ranks-bedrock.mcpack` (11.3 KB), `blockverse-ranks-java.zip` (17.2 KB) |
 | 2026-12-20 17:17:00 | [`v1.1.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.1.0) | BlockVerse SMP Resource Pack v1.1.0 | `blockverse-ranks-bedrock.mcpack` (11.9 KB), `blockverse-ranks-java.zip` (39.5 KB) |
+| 2026-12-20 17:45:10 | [`v1.1.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.1.1) | BlockVerse SMP Resource Pack v1.1.1 | `blockverse-ranks-bedrock.mcpack` (11.9 KB), `blockverse-ranks-java.zip` (40.8 KB) |
