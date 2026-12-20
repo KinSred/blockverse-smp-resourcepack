@@ -151,10 +151,10 @@ Tải URL trực tiếp từ mục **Releases** (`v1.1.0`) và điền cùng mã
 
 ```properties
 require-resource-pack=true
-resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.2.0/blockverse-ranks-java.zip
-resource-pack-sha1=92b6fabf68736e0dded5f136bdf4b38e9627c5c2
-resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1200
-resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~42 KB) để hiển thị huy hiệu Rank (+QUEEN), Logo 3D, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
+resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.2.1/blockverse-ranks-java.zip
+resource-pack-sha1=84d2fd048316860e42e4bd9a8c7a4426a5f6f941
+resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1201
+resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~81 KB) để hiển thị huy hiệu Rank động lấp lánh, Logo 3D, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
 ```
 
 > Lưu ý: Thay đổi trong `server.properties` có hiệu lực sau khi **restart** server Paper. Đổi `resource-pack-id` khi nâng cấp giúp client tự làm mới cache sạch sẽ.
@@ -170,6 +170,9 @@ resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu
 ---
 
 ## Lịch sử phiên bản
+
+### `v1.2.1` (21/12/2026)
+- Thêm **48 khung hình hiệu ứng viền sáng lấp lánh chạy vòng quanh** (`U+E040–U+E06F`, 6 frame/hạng) cho 8 hạng cao cấp: **`VIP+`**, **`KING`**, **`QUEEN`**, **`HELPER`**, **`BUILDER`**, **`MOD`**, **`ADMIN`**, **`OWNER`** (đồng bộ cả Java & Bedrock `glyph_E0.png`).
 
 ### `v1.2.0` (21/12/2026)
 - Thêm huy hiệu Rank **`QUEEN`** (`U+E00A`, `51×13px` Java + huy hiệu vuông `16×16` trên Bedrock `glyph_E0.png`) — đồng cấp với `KING`, tông hồng ruby viền vàng vương miện đính ngọc dành cho người chơi nữ.
