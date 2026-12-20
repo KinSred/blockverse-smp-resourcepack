@@ -79,7 +79,7 @@ Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong
 | **Tag Đồng Hành** | `U+E020` | `\uE020` | `icons/tag_donghanh.png` | `11×9` |
 | **Tag Khai Quốc** | `U+E021` | `\uE021` | `icons/tag_khaiquoc.png` | `11×9` |
 | **Tag Chiến Thần** | `U+E022` | `\uE022` | `icons/tag_chienthan.png` | `11×9` |
-| **TAB Logo Banner** | `U+E030` | `\uE030` | `banners/tab_logo.png` | `196×26` |
+| **TAB Logo Banner** | `U+E030` | `\uE030` | `banner/blockverse_logo.png` | `196×26` |
 
 ### 4. 20 Texture Vật Phẩm Custom (`custom_model_data`)
 
@@ -89,18 +89,18 @@ Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong
 | `7702` | `echo_shard` | Bùa Hộ Mệnh Toàn Diện | `bua_toan_dien` |
 | `7703` | `prismarine_crystals` | Bùa Tịnh Tâm | `bua_giu_xp` |
 | `7710` | `paper` | Phiếu Đổi Nguyên Liệu Cổ Hội | `phieu_co_hoi` |
-| `7711` | `map` | Khế Ước Mở Đất | `khe_uoc_dat` |
+| `7711` | `map` | Khế Ước Mở Đất | `phieu_claim_100` |
 | `7801` | `glow_berries` | Đèn Đom Đóm (10 phút) | `cv_nv_1` |
 | `7802` | `magma_cream` | Tro Kháng Hỏa (10 phút) | `cv_fr_1` |
 | `7803` | `feather` | Lông Gió Nhẹ (10 phút) | `cv_sp_1` |
 | `7804` | `nautilus_shell` | Bọt Hải Lưu (10 phút) | `cv_wb_1` |
-| `7805` | `lantern` | Đèn Đom Đóm Vĩnh Cửu | `cv_nv_perm` |
-| `7806` | `blaze_powder` | Tim Lò Kháng Hỏa Vĩnh Cửu | `cv_fr_perm` |
-| `7807` | `breeze_rod` | Cánh Gió Nhẹ Vĩnh Cửu | `cv_sp_perm` |
-| `7808` | `heart_of_the_sea` | Ngọc Hải Lưu Vĩnh Cửu | `cv_wb_perm` |
+| `7805` | `lantern` | Đèn Đom Đóm Vĩnh Cửu | `cv_nv_p` |
+| `7806` | `blaze_rod` | Tim Lò Kháng Hỏa Vĩnh Cửu | `cv_fr_p` |
+| `7807` | `breeze_rod` | Cánh Gió Nhẹ Vĩnh Cửu | `cv_sp_p` |
+| `7808` | `heart_of_the_sea` | Ngọc Hải Lưu Vĩnh Cửu | `cv_wb_p` |
 | `7809` | `paper` | Cuộn Về Sảnh | `tp_lobby_scroll` |
-| `7810` | `bundle` | Túi Quà Cổ Hội | `tui_qua_co_hoi` |
-| `7811` | `fishing_rod` | Cần Câu Kho Báu | `can_cau_kho_bau` |
+| `7810` | `shulker_shell` | Túi Quà Cổ Hội | `tui_qua_ch` |
+| `7811` | `fishing_rod` | Cần Câu Kho Báu | `can_cau_kb` |
 | `7812` | `experience_bottle` | Bình Kinh Nghiệm Nén | `binh_xp_250` |
 | `7813` | `goat_horn` | Còi Hiệu Gọi Bạn | `coi_goi_ban` |
 | `7814` | `firework_rocket` | Pháo Hoa Lễ Hội | `phao_le_hoi` |
@@ -118,11 +118,11 @@ blockverse-smp-resourcepack/
 │   └── assets/
 │       ├── minecraft/
 │       │   ├── font/default.json        # Khai báo bitmap font U+E001..U+E030
-│       │   ├── items/*.json             # 16 định nghĩa 1.21.4 range_dispatch cho CMD 7701–7815
+│       │   ├── items/*.json             # 18 định nghĩa 1.21.4 range_dispatch cho CMD 7701–7815
 │       │   └── textures/font/
 │       │       ├── ranks/               # 9 huy hiệu Rank (13px)
 │       │       ├── icons/               # 19 icon UI & danh hiệu (11×9px)
-│       │       └── banners/             # TAB Logo Banner (196×26px)
+│       │       └── banner/              # TAB Logo Banner (196×26px)
 │       └── blockverse/
 │           ├── models/item/*.json       # 20 item model
 │           └── textures/item/*.png      # 20 texture vật phẩm 16×16
