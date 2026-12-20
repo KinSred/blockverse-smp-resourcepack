@@ -1,0 +1,7 @@
+# Valoria / BlockVerse SMP — Resource Pack Release History
+
+Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitHub Releases (binary `.zip`/`.mcpack` được lưu trực tiếp trong mục **Releases**).
+
+| Ngày phát hành (UTC) | Tag | Tên bản phát hành | Tệp đính kèm |
+| :--- | :--- | :--- | :--- |
+| 2026-12-20 16:32:08 | [`v1.0.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.0.0) | BlockVerse SMP Resource Pack v1.0.0 | `blockverse-ranks-bedrock.mcpack` (11.3 KB), `blockverse-ranks-java.zip` (17.2 KB) |
