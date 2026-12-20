@@ -45,6 +45,7 @@ Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong
 | `vip` | **VIP** | `U+E002` | `\uE002` | `ranks/vip.png` | `35×13` |
 | `vipplus` | **VIP+** | `U+E003` | `\uE003` | `ranks/vipplus.png` | `41×13` |
 | `king` | **KING** | `U+E004` | `\uE004` | `ranks/king.png` | `45×13` |
+| `queen` | **QUEEN** | `U+E00A` | `\uE00A` | `ranks/queen.png` | `51×13` |
 | `helper` | **HELPER** | `U+E005` | `\uE005` | `ranks/helper.png` | `51×13` |
 | `builder` | **BUILDER** | `U+E006` | `\uE006` | `ranks/builder.png` | `55×13` |
 | `mod` | **MOD** | `U+E007` | `\uE007` | `ranks/mod.png` | `40×13` |
@@ -150,10 +151,10 @@ Tải URL trực tiếp từ mục **Releases** (`v1.1.0`) và điền cùng mã
 
 ```properties
 require-resource-pack=true
-resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.1.1/blockverse-ranks-java.zip
-resource-pack-sha1=df4df4e634142fa5abb79cce64746a6678a0bba6
-resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1101
-resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~41 KB) để hiển thị huy hiệu Rank, Logo 3D, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
+resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.2.0/blockverse-ranks-java.zip
+resource-pack-sha1=92b6fabf68736e0dded5f136bdf4b38e9627c5c2
+resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1200
+resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~42 KB) để hiển thị huy hiệu Rank (+QUEEN), Logo 3D, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
 ```
 
 > Lưu ý: Thay đổi trong `server.properties` có hiệu lực sau khi **restart** server Paper. Đổi `resource-pack-id` khi nâng cấp giúp client tự làm mới cache sạch sẽ.
@@ -169,6 +170,9 @@ resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu
 ---
 
 ## Lịch sử phiên bản
+
+### `v1.2.0` (21/12/2026)
+- Thêm huy hiệu Rank **`QUEEN`** (`U+E00A`, `51×13px` Java + huy hiệu vuông `16×16` trên Bedrock `glyph_E0.png`) — đồng cấp với `KING`, tông hồng ruby viền vàng vương miện đính ngọc dành cho người chơi nữ.
 
 ### `v1.1.1` (21/12/2026)
 - Nâng cấp **TAB Logo Banner (`U+E030`)** sang dạng **chữ 3D nổi khối cao thấp** (`216×56px`, `height: 36, ascent: 28`), bỏ khung hộp tối cũ để nổi trực tiếp với nền trong suốt và khung `✦ SMP ✦` nổi phía dưới.
