@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7802,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/cv_fr_1"
+        }
+      },
+      {
+        "threshold": 7803,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/magma_cream"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/magma_cream"
+    }
+  }
+}

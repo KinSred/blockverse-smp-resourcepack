@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7808,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/cv_wb_p"
+        }
+      },
+      {
+        "threshold": 7809,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/heart_of_the_sea"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/heart_of_the_sea"
+    }
+  }
+}

@@ -1,31 +1,43 @@
 # ✦ BlockVerse SMP — Official Resource Pack (Java & Bedrock)
 
-Gói **Resource Pack chính thức** của server **BlockVerse SMP** (`Paper 1.21.4`, hỗ trợ `Java 1.21.x–26.x` và `PE / Bedrock` qua `Geyser-Spigot`), cung cấp bộ **9 huy hiệu Rank pixel-art** và **8 icon UI tùy chỉnh** siêu nhẹ (~17 KB), tải trong chưa tới 1 giây.
+Gói **Resource Pack chính thức** của server **BlockVerse SMP** (`Paper 1.21.4`, hỗ trợ `Java 1.21.x–26.x` và `PE / Bedrock` qua `Geyser-Spigot`), cung cấp:
+- **9 huy hiệu Rank pixel-art** (`MEMBER` → `OWNER`)
+- **TAB Header Logo Banner pixel-art** (`BLOCKVERSE SMP`)
+- **19 icon UI & danh hiệu đặc biệt** (`Xu`, `Tiền`, `Claim`, `PvP`, `Tứ Cổ Hội`, `HUD`, `Tag đặc biệt`)
+- **20 texture vật phẩm tùy chỉnh `16×16`** chuẩn Minecraft `1.21.4+` (`minecraft:items` `range_dispatch`)
 
-![BlockVerse SMP — Rank & UI Pack V3](preview/showcase_v3.png)
+Tổng dung lượng gói Java chỉ **~40 KB** (Bedrock **~12 KB**), tải xong trong chưa tới 1 giây.
+
+![BlockVerse SMP — Resource Pack v1.1.0 Showcase](preview/showcase_v11.png)
 
 ---
 
 ## Tính năng chính
 
 - **9 Huy hiệu Rank tạo hình riêng theo cấp bậc** (`MEMBER` → `OWNER`):
-  - Chiều cao đồng nhất **`13px`** (`height: 9`, `ascent: 8` trên Java) — **không bị dính dòng chat**, không cắt viền trên điện thoại.
+  - Chiều cao đồng nhất **`13px`** (`height: 9`, `ascent: 8` trên Java) — **không dính dòng chat**, không cắt viền trên điện thoại.
   - Phối màu tăng tương phản ban ngày (chữ trắng + bóng đổ đậm trên `VIP`, `VIP+`, `KING`, `MOD`, `ADMIN`, `OWNER`).
-- **8 Icon UI Pixel-Art đồng bộ** cho Chat, Scoreboard, TAB và Menu:
-  - `Xu`, `Tiền ($)`, `Claim`, `PvP`, và 4 biểu tượng `Tứ Cổ Hội` (`Điền Dã / Farm`, `Dung Lô`, `Tuần Đêm`, `Khảo Cổ`).
+- **TAB Header Logo Banner (`U+E030`):**
+  - Logo pixel-art `BLOCKVERSE SMP` cỡ `196×26px` (`height: 24`, `ascent: 20` trên Java) hiển thị ngay đầu bảng TAB; trên Bedrock hiển thị huy hiệu vuông `16×16` sắc nét không bị kéo dãn.
+- **19 Icon UI & Danh Hiệu Pixel-Art:**
+  - **8 icon lõi (`U+E010–U+E017`):** `Xu`, `Tiền ($)`, `Claim`, `PvP`, và 4 biểu tượng `Tứ Cổ Hội` (`Điền Dã`, `Dung Lô`, `Tuần Đêm`, `Khảo Cổ`).
+  - **8 icon HUD (`U+E018–U+E01F`):** `Đồng Hồ`, `Online`, `Ping`, `Tim`, `Đầu Lâu`, `Cúp Top`, `Mic Voice Chat`, `Hộp Quà`.
+  - **3 mini-badge Danh Hiệu đặc biệt (`U+E020–U+E022`):** `Đồng Hành`, `Khai Quốc`, `Chiến Thần`.
+- **20 Texture Vật Phẩm Custom `16×16` (`custom_model_data: 7701–7815`):**
+  - Dùng chuẩn mới của Minecraft `1.21.4+` (`assets/minecraft/items/*.json` với `range_dispatch`), bảo toàn hoàn toàn các item vanilla (kể cả trạng thái quăng cần câu `fishing_rod/cast` và thổi sừng `goat_horn` `using_item`).
 - **Hỗ trợ đồng thời Java & PE/Bedrock (`Geyser-Spigot`):**
-  - **Java (`blockverse-ranks-java.zip`):** Hiển thị trọn vẹn huy hiệu ngang pixel-art (`35–55×13px`) ở Chat (`LPC`), Tablist/Scoreboard (`TAB`) và Nametag (`DisplayTags`).
-  - **Bedrock (`blockverse-ranks-bedrock.mcpack`):** Dùng chung bộ mã Unicode `U+E001..U+E017` qua `font/glyph_E0.png` (`256×256`, lưới 16×16). Mỗi Rank có huy hiệu vuông `16×16` sắc nét riêng, **không bị kéo dãn hay hiển thị ô vuông lỗi font (`□`)**.
+  - **Java (`blockverse-ranks-java.zip`):** Đầy đủ 9 badge ngang, logo TAB, 19 icon UI và 20 texture vật phẩm.
+  - **Bedrock (`blockverse-ranks-bedrock.mcpack`):** Dùng chung toàn bộ mã Unicode `U+E001..U+E030` qua `font/glyph_E0.png` (`256×256`, lưới 16×16) — không bị ô vuông lỗi font (`□`).
 
-![Bedrock glyph_E0 Preview](preview/bedrock_glyph_e0_preview.png)
+![BlockVerse SMP — Rank Badges V3.1](preview/showcase_v3.png)
 
 ---
 
-## Bảng mã ký tự Unicode (PUA `U+E001` – `U+E017`)
+## Bảng mã ký tự Unicode (PUA `U+E001` – `U+E030`)
 
-> **Lưu ý quan trọng:** Luôn đặt màu trắng (`&f` với legacy hoặc `<white>` với MiniMessage) ngay trước ký tự icon để Minecraft không phủ màu làm lệch màu gốc của ảnh PNG.
+> **Lưu ý quan trọng:** Luôn đặt màu trắng (`&f` với legacy/TAB/DecentHolograms/AuMenus/DeluxeTags hoặc `<white>` với MiniMessage) ngay trước ký tự icon để Minecraft không phủ màu làm lệch màu gốc của ảnh PNG.
 
-### 1. Huy hiệu Rank
+### 1. Huy hiệu Rank (`U+E001` – `U+E009`)
 
 | Nhóm LuckPerms | Hiển thị | Mã Unicode | Ký tự | File Java | Cỡ PNG |
 |---|---|---|---|---|---|
@@ -39,7 +51,7 @@ Gói **Resource Pack chính thức** của server **BlockVerse SMP** (`Paper 1.2
 | `admin` | **ADMIN** | `U+E008` | `\uE008` | `ranks/admin.png` | `49×13` |
 | `owner` | **OWNER** | `U+E009` | `\uE009` | `ranks/owner.png` | `53×13` |
 
-### 2. Icon UI tùy chỉnh
+### 2. Icon UI lõi & Tứ Cổ Hội (`U+E010` – `U+E017`)
 
 | Tên icon | Mã Unicode | Ký tự | File Java | Cỡ PNG |
 |---|---|---|---|---|
@@ -52,6 +64,48 @@ Gói **Resource Pack chính thức** của server **BlockVerse SMP** (`Paper 1.2
 | **Hội Tuần Đêm** | `U+E016` | `\uE016` | `icons/tuandem.png` | `11×9` |
 | **Hội Khảo Cổ** | `U+E017` | `\uE017` | `icons/khaoco.png` | `11×9` |
 
+### 3. Icon HUD, Danh Hiệu Đặc Biệt & TAB Banner (`U+E018` – `U+E030`)
+
+| Tên icon | Mã Unicode | Ký tự | File Java | Cỡ PNG |
+|---|---|---|---|---|
+| **Đồng Hồ / Reset** | `U+E018` | `\uE018` | `icons/clock.png` | `11×9` |
+| **Người Chơi Online** | `U+E019` | `\uE019` | `icons/online.png` | `11×9` |
+| **Độ Trễ / Ping** | `U+E01A` | `\uE01A` | `icons/ping.png` | `11×9` |
+| **Máu / Tim** | `U+E01B` | `\uE01B` | `icons/heart.png` | `11×9` |
+| **Đầu Lâu / Tử Vong** | `U+E01C` | `\uE01C` | `icons/skull.png` | `11×9` |
+| **Cúp Top BXH** | `U+E01D` | `\uE01D` | `icons/trophy.png` | `11×9` |
+| **Mic / Voice Chat** | `U+E01E` | `\uE01E` | `icons/mic.png` | `11×9` |
+| **Hộp Quà / Kits** | `U+E01F` | `\uE01F` | `icons/gift.png` | `11×9` |
+| **Tag Đồng Hành** | `U+E020` | `\uE020` | `icons/tag_donghanh.png` | `11×9` |
+| **Tag Khai Quốc** | `U+E021` | `\uE021` | `icons/tag_khaiquoc.png` | `11×9` |
+| **Tag Chiến Thần** | `U+E022` | `\uE022` | `icons/tag_chienthan.png` | `11×9` |
+| **TAB Logo Banner** | `U+E030` | `\uE030` | `banners/tab_logo.png` | `196×26` |
+
+### 4. 20 Texture Vật Phẩm Custom (`custom_model_data`)
+
+| CMD | Vật phẩm gốc (`minecraft:`) | Tên trong game | Model (`blockverse:item/...`) |
+|---|---|---|---|
+| `7701` | `paper` | Bùa Giữ Đồ | `bua_giu_do` |
+| `7702` | `echo_shard` | Bùa Hộ Mệnh Toàn Diện | `bua_toan_dien` |
+| `7703` | `prismarine_crystals` | Bùa Tịnh Tâm | `bua_giu_xp` |
+| `7710` | `paper` | Phiếu Đổi Nguyên Liệu Cổ Hội | `phieu_co_hoi` |
+| `7711` | `map` | Khế Ước Mở Đất | `khe_uoc_dat` |
+| `7801` | `glow_berries` | Đèn Đom Đóm (10 phút) | `cv_nv_1` |
+| `7802` | `magma_cream` | Tro Kháng Hỏa (10 phút) | `cv_fr_1` |
+| `7803` | `feather` | Lông Gió Nhẹ (10 phút) | `cv_sp_1` |
+| `7804` | `nautilus_shell` | Bọt Hải Lưu (10 phút) | `cv_wb_1` |
+| `7805` | `lantern` | Đèn Đom Đóm Vĩnh Cửu | `cv_nv_perm` |
+| `7806` | `blaze_powder` | Tim Lò Kháng Hỏa Vĩnh Cửu | `cv_fr_perm` |
+| `7807` | `breeze_rod` | Cánh Gió Nhẹ Vĩnh Cửu | `cv_sp_perm` |
+| `7808` | `heart_of_the_sea` | Ngọc Hải Lưu Vĩnh Cửu | `cv_wb_perm` |
+| `7809` | `paper` | Cuộn Về Sảnh | `tp_lobby_scroll` |
+| `7810` | `bundle` | Túi Quà Cổ Hội | `tui_qua_co_hoi` |
+| `7811` | `fishing_rod` | Cần Câu Kho Báu | `can_cau_kho_bau` |
+| `7812` | `experience_bottle` | Bình Kinh Nghiệm Nén | `binh_xp_250` |
+| `7813` | `goat_horn` | Còi Hiệu Gọi Bạn | `coi_goi_ban` |
+| `7814` | `firework_rocket` | Pháo Hoa Lễ Hội | `phao_le_hoi` |
+| `7815` | `cookie` | Kẹo Mừng Tuổi SMP | `keo_smp` |
+
 ---
 
 ## Cấu trúc thư mục
@@ -61,19 +115,26 @@ blockverse-smp-resourcepack/
 ├── java/                                # Mã nguồn gói Java Edition
 │   ├── pack.mcmeta                      # pack_format 46 (hỗ trợ 34–99: 1.21.x–26.x)
 │   ├── pack.png                         # Icon server BlockVerse SMP
-│   └── assets/minecraft/
-│       ├── font/default.json            # Khai báo bitmap font U+E001..U+E017
-│       └── textures/font/
-│           ├── ranks/                   # 9 huy hiệu Rank (13px)
-│           └── icons/                   # 8 icon UI (11×9px)
+│   └── assets/
+│       ├── minecraft/
+│       │   ├── font/default.json        # Khai báo bitmap font U+E001..U+E030
+│       │   ├── items/*.json             # 16 định nghĩa 1.21.4 range_dispatch cho CMD 7701–7815
+│       │   └── textures/font/
+│       │       ├── ranks/               # 9 huy hiệu Rank (13px)
+│       │       ├── icons/               # 19 icon UI & danh hiệu (11×9px)
+│       │       └── banners/             # TAB Logo Banner (196×26px)
+│       └── blockverse/
+│           ├── models/item/*.json       # 20 item model
+│           └── textures/item/*.png      # 20 texture vật phẩm 16×16
 ├── bedrock/                             # Mã nguồn gói Bedrock / Geyser
-│   ├── manifest.json                    # Bedrock Resource Pack v2
+│   ├── manifest.json                    # Bedrock Resource Pack v1.1.0
 │   ├── pack_icon.png                    # Icon server BlockVerse SMP
-│   └── font/glyph_E0.png                # Bảng glyph 256×256 (ô 16×16)
+│   └── font/glyph_E0.png                # Bảng glyph 256×256 (ô 16×16 cho U+E001..U+E030)
 ├── dist/                                # File đóng gói sẵn để tải/release
-│   ├── blockverse-ranks-java.zip        # ~17.6 KB
-│   └── blockverse-ranks-bedrock.mcpack  # ~11.5 KB
+│   ├── blockverse-ranks-java.zip        # ~40.5 KB
+│   └── blockverse-ranks-bedrock.mcpack  # ~12.2 KB
 ├── preview/                             # Ảnh xem trước
+│   ├── showcase_v11.png
 │   ├── showcase_v3.png
 │   └── bedrock_glyph_e0_preview.png
 ├── checksums.txt                        # Mã SHA-1 & SHA-256
@@ -85,16 +146,17 @@ blockverse-smp-resourcepack/
 ## Hướng dẫn cài đặt trên Server
 
 ### 1. Java Edition (`server.properties`)
-Tải URL trực tiếp từ mục **Releases** (`v1.0.0`) và điền cùng mã **SHA-1** (trong `checksums.txt`) vào `server.properties`:
+Tải URL trực tiếp từ mục **Releases** (`v1.1.0`) và điền cùng mã **SHA-1** (trong `checksums.txt`) vào `server.properties`:
 
 ```properties
 require-resource-pack=true
-resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.0.0/blockverse-ranks-java.zip
-resource-pack-sha1=ac71baa6a85c186ea0fded1c9490e37b0c68ec7c
-resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~18 KB) để hiển thị huy hiệu Rank & Icon sắc nét. Bấm Đồng ý để vào chơi!","color":"gold"}
+resource-pack=https://github.com/KinSred/blockverse-smp-resourcepack/releases/download/v1.1.0/blockverse-ranks-java.zip
+resource-pack-sha1=9bd661d7d52eb0a396b4e4338fe50272925bf4e7
+resource-pack-id=b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1100
+resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu nhẹ (~40 KB) để hiển thị huy hiệu Rank, Logo, Icon UI & 20 vật phẩm tùy chỉnh. Bấm Đồng ý để vào chơi!","color":"gold"}
 ```
 
-> Lưu ý: Thay đổi trong `server.properties` có hiệu lực sau khi **restart** server Paper.
+> Lưu ý: Thay đổi trong `server.properties` có hiệu lực sau khi **restart** server Paper. Đổi `resource-pack-id` khi nâng cấp giúp client tự làm mới cache sạch sẽ.
 
 ### 2. PE / Bedrock (`Geyser-Spigot`)
 1. Chép `dist/blockverse-ranks-bedrock.mcpack` vào thư mục `/plugins/Geyser-Spigot/packs/` trên server.
@@ -102,21 +164,16 @@ resource-pack-prompt={"text":"BlockVerse SMP sử dụng gói tài nguyên siêu
 
 ### 3. LuckPerms (đồng bộ `LPC`, `TAB`, `DisplayTags`)
 - `prefix` (dùng cho `TAB` tablist & scoreboard): `&f<ký tự Unicode> ` (giữ nguyên độ ưu tiên `1 / 10 / 20 / 30 / 40 / 50 / 60 / 70 / 80`).
-- `meta ntprefix` (dùng cho `LPC` chat & `DisplayTags` nametag): `<white><ký tự Unicode> </white>`.
-
----
-
-## Quy trình cập nhật phiên bản mới
-
-1. Chỉnh sửa PNG trong `java/` và `bedrock/font/glyph_E0.png`.
-2. Đóng gói lại `dist/blockverse-ranks-java.zip` và `dist/blockverse-ranks-bedrock.mcpack`, tăng `version` trong `bedrock/manifest.json`.
-3. Tạo GitHub Release mới (ví dụ `v1.0.1`) để đổi URL (tránh cache phía client Java), cập nhật URL + `resource-pack-sha1` mới vào `server.properties`.
+- `meta ntprefix` (dùng cho `LPC` chat & `DisplayTags` nametag): `<ký tự Unicode> `.
 
 ---
 
 ## Lịch sử phiên bản
 
+### `v1.1.0` (21/12/2026)
+- Thêm **TAB Header Logo Banner pixel-art** (`U+E030`, `196×26px` Java / `16×16` crest Bedrock).
+- Thêm **8 icon HUD** (`U+E018–U+E01F`: đồng hồ, online, ping, tim, đầu lâu, cúp top, mic voice chat, hộp quà) và **3 mini-badge Danh Hiệu đặc biệt** (`U+E020–U+E022`: `Đồng Hành`, `Khai Quốc`, `Chiến Thần`).
+- Thêm **20 texture vật phẩm custom `16×16`** cho toàn bộ Bùa Hộ Mệnh, Phiếu Cổ Hội, Khế Ước Đất, 8 Cổ Vật, Cuộn Về Sảnh, Túi Quà, Cần Câu Kho Báu, Bình EXP, Còi Hiệu, Pháo Hoa và Kẹo Mừng Tuổi (chuẩn `1.21.4+` `minecraft:items` `range_dispatch`).
+
 ### `v1.0.0` (20/12/2026)
-- Phát hành chính thức bộ **9 huy hiệu Rank** (chỉnh sửa theo chuẩn V3.1: `MOD` xanh chàm + khiên thép bạc, `OWNER` ấn sao hoàng gia 8 cánh riêng biệt, `BUILDER` búa thép thợ mộc, tăng tương phản ban ngày cho `VIP`/`VIP+`, chiều cao đồng nhất `13px`).
-- Phát hành bộ **8 icon UI pixel-art** (`Xu`, `Tiền ($)`, `Claim`, `PvP`, `Hội Điền Dã`, `Hội Dung Lô`, `Hội Tuần Đêm`, `Hội Khảo Cổ`).
-- Đóng gói đầy đủ cho cả **Java `1.21.4–26.x`** và **Bedrock / Geyser**.
+- Phát hành bộ **9 huy hiệu Rank** chuẩn V3.1 và **8 icon UI lõi** cho cả **Java `1.21.4–26.x`** và **Bedrock / Geyser**.

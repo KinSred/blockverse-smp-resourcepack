@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7702,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/bua_toan_dien"
+        }
+      },
+      {
+        "threshold": 7703,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/echo_shard"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/echo_shard"
+    }
+  }
+}

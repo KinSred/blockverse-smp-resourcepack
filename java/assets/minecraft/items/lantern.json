@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7805,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/cv_nv_p"
+        }
+      },
+      {
+        "threshold": 7806,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/lantern"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/lantern"
+    }
+  }
+}

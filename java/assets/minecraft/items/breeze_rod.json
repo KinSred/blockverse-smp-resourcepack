@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7807,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/cv_sp_p"
+        }
+      },
+      {
+        "threshold": 7808,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/breeze_rod"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/breeze_rod"
+    }
+  }
+}

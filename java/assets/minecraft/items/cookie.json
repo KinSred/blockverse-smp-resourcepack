@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7815,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/keo_smp"
+        }
+      },
+      {
+        "threshold": 7816,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/cookie"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/cookie"
+    }
+  }
+}

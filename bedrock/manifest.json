@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "name": "BlockVerse SMP - Rank Badges & UI Icons",
-    "description": "Huy hiệu Rank & Icon UI chính thức cho BlockVerse SMP (Geyser/Bedrock)",
+    "name": "BlockVerse SMP - Rank, UI & Items Pack",
+    "description": "Huy hiệu Rank, Icon UI & Logo chính thức cho BlockVerse SMP (v1.1.0)",
     "uuid": "b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1001",
     "version": [
       1,
-      0,
+      1,
       0
     ],
     "min_engine_version": [
@@ -17,12 +17,12 @@
   },
   "modules": [
     {
-      "description": "BlockVerse SMP Unicode Glyph Sheet (U+E001..U+E017)",
+      "description": "BlockVerse SMP Unicode Glyph Sheet (U+E001..U+E030)",
       "type": "resources",
       "uuid": "b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1002",
       "version": [
         1,
-        0,
+        1,
         0
       ]
     }

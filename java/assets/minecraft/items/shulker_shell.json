@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7810,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/tui_qua_ch"
+        }
+      },
+      {
+        "threshold": 7811,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/shulker_shell"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/shulker_shell"
+    }
+  }
+}

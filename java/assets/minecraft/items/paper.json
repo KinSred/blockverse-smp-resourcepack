@@ -1,0 +1,54 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7701,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/bua_giu_do"
+        }
+      },
+      {
+        "threshold": 7702,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 7710,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/phieu_co_hoi"
+        }
+      },
+      {
+        "threshold": 7711,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 7809,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/tp_lobby_scroll"
+        }
+      },
+      {
+        "threshold": 7810,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7711,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/phieu_claim_100"
+        }
+      },
+      {
+        "threshold": 7712,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/map"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/map"
+    }
+  }
+}

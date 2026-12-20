@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7812,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/binh_xp_250"
+        }
+      },
+      {
+        "threshold": 7813,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/experience_bottle"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/experience_bottle"
+    }
+  }
+}

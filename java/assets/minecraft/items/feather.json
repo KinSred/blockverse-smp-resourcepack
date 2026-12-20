@@ -1,0 +1,26 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 7803,
+        "model": {
+          "type": "minecraft:model",
+          "model": "blockverse:item/cv_sp_1"
+        }
+      },
+      {
+        "threshold": 7804,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/feather"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/feather"
+    }
+  }
+}

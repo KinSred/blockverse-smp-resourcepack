@@ -1,9 +1,9 @@
 blockverse-ranks-java.zip
-  Size:   17645 bytes
-  SHA-1:  ac71baa6a85c186ea0fded1c9490e37b0c68ec7c
-  SHA-256: a8a134a1dd63a3ab0b54ac469a7fc67832e277c024e547bfe9c882f65f49d519
+  Size:    40477 bytes
+  SHA-1:   9bd661d7d52eb0a396b4e4338fe50272925bf4e7
+  SHA-256: 4ea49f2fc2250dc22662db70ac6050e9ab46891648b2db2718f1ed2133f1b67d
 
 blockverse-ranks-bedrock.mcpack
-  Size:   11542 bytes
-  SHA-1:  6e8a68cdb0fa9eec86fad986a48c1594f78a3f82
-  SHA-256: 79c54f37a4b16ca58e2a4f35661f118e41944aa4e8c66a75d3e766d9db3000fd
+  Size:    12216 bytes
+  SHA-1:   92d565cc6da0a8533de6572b0c9995b0f9104cf9
+  SHA-256: f330ade60af9c0fa34e5e72a91793c2d74dac9cb065ab65610e8ea4a7705d1e7
