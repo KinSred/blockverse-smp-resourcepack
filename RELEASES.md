@@ -23,3 +23,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-21 09:05:13 | [`v1.6.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.6.1) | BlockVerse SMP Resource Pack v1.6.1 (Crossbow/Bow Aim & F5 Shield Fix) | `BlockVerse_ResourcePack_v1.6.1.zip` (238.5 KB) |
 | 2026-12-21 09:29:46 | [`v1.6.2`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.6.2) | BlockVerse SMP Resource Pack v1.6.2 | `BlockVerse_ResourcePack_v1.6.2.zip` (255.9 KB) |
 | 2026-12-21 10:00:19 | [`v1.6.3`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.6.3) | BlockVerse SMP Resource Pack v1.6.3 | `BlockVerse_ResourcePack_v1.6.3.zip` (263.8 KB) |
+| 2026-12-21 10:35:56 | [`v1.6.4`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.6.4) | BlockVerse SMP Resource Pack v1.6.4 | `BlockVerse_ResourcePack_v1.6.4.zip` (263.8 KB) |
