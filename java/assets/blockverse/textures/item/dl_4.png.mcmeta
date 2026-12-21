@@ -1,23 +1,6 @@
 {
   "animation": {
-    "interpolate": false,
-    "frames": [
-      {
-        "index": 0,
-        "time": 38
-      },
-      {
-        "index": 1,
-        "time": 9
-      },
-      {
-        "index": 2,
-        "time": 8
-      },
-      {
-        "index": 3,
-        "time": 11
-      }
-    ]
+    "frametime": 6,
+    "interpolate": false
   }
 }
