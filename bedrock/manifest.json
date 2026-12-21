@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "BlockVerse SMP - Rank, UI & Items Pack",
-    "description": "Huy hiệu Rank, Icon UI & Logo chính thức cho BlockVerse SMP (v1.1.0)",
+    "name": "BlockVerse SMP - Rank, UI & Items Pack (v1.6.7)",
+    "description": "Đồng bộ 160 glyph Rank, HUD & RPG Icon từ Java Resource Pack v1.6.7",
     "uuid": "b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1001",
     "version": [
       1,
-      2,
-      1
+      6,
+      7
     ],
     "min_engine_version": [
       1,
@@ -17,13 +17,13 @@
   },
   "modules": [
     {
-      "description": "BlockVerse SMP Unicode Glyph Sheet (U+E001..U+E030)",
+      "description": "BlockVerse SMP Unicode Glyph Sheet (160 glyphs, U+E001..U+E0AF)",
       "type": "resources",
       "uuid": "b7e4c2a1-91f0-4a8e-8d12-6f4b0c9e1002",
       "version": [
         1,
-        2,
-        1
+        6,
+        7
       ]
     }
   ]
