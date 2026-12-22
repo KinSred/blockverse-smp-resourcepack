@@ -32,3 +32,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-22 08:12:08 | [`v1.7.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.7.0) | BlockVerse SMP Resource Pack v1.7.0 — Tier VI Hư Không | `BlockVerse_ResourcePack_v1.7.0.zip` (292.6 KB) |
 | 2026-12-22 08:23:51 | [`v1.8.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.8.0) | BlockVerse SMP Resource Pack v1.8.0 — Trọn Bộ Tier VI Hư Không | `BlockVerse_ResourcePack_v1.8.0.zip` (381.3 KB) |
 | 2026-12-22 08:29:43 | [`v1.8.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.8.1) | BlockVerse SMP Resource Pack v1.8.1 — Đồng Bộ 3D Toàn Bộ Tier VI | `BlockVerse_ResourcePack_v1.8.1.zip` (393.7 KB) |
+| 2026-12-22 09:55:37 | [`v1.9.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.9.0) | BlockVerse SMP Resource Pack v1.9.0 | `BlockVerse_ResourcePack_v1.9.0.zip` (494.5 KB) |
