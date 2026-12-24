@@ -50,3 +50,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-24 07:36:04 | [`v2.0.5`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.0.5) | BlockVerse SMP Resource Pack v2.0.5 | `BlockVerse_ResourcePack_v2.0.5.zip` (726.4 KB) |
 | 2026-12-24 07:44:23 | [`v2.0.6`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.0.6) | BlockVerse SMP Resource Pack v2.0.6 | `BlockVerse_ResourcePack_v2.0.6.zip` (729.1 KB) |
 | 2026-12-24 07:58:19 | [`v2.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.1) | BlockVerse SMP Resource Pack v2.1 | `BlockVerse_ResourcePack_v2.1.zip` (729.4 KB) |
+| 2026-12-24 09:43:37 | [`v2.2`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.2) | BlockVerse SMP Resource Pack v2.2 | `BlockVerse_ResourcePack_v2.2.zip` (752.6 KB) |
