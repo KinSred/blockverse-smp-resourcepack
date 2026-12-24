@@ -42,3 +42,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-22 19:49:50 | [`v1.9.7`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.9.7) | BlockVerse SMP Resource Pack v1.9.7 | `BlockVerse_ResourcePack_v1.9.7.zip` (613.9 KB) |
 | 2026-12-23 05:43:22 | [`v1.9.8`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.9.8) | BlockVerse SMP Resource Pack v1.9.8 — Void Sovereign & Mastercraft Integration | `BlockVerse_ResourcePack_v1.9.8.zip` (621.1 KB) |
 | 2026-12-23 18:02:04 | [`v1.9.9`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v1.9.9) | v1.9.9 — Animated Fund Member Icons | `BlockVerse_ResourcePack_v1.9.9.zip` (631.2 KB) |
+| 2026-12-24 06:12:07 | [`v2.0.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.0.0) | BlockVerse SMP Resource Pack v2.0.0 | `BlockVerse_ResourcePack_v2.0.0.zip` (711.1 KB) |
