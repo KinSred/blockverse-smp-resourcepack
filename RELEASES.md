@@ -71,3 +71,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-25 11:14:32 | [`v2.13`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.13) | BlockVerse SMP Resource Pack v2.13 | `BlockVerse_ResourcePack_v2.13.zip` (966.5 KB) |
 | 2026-12-25 11:31:37 | [`v2.14`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v2.14) | BlockVerse SMP Resource Pack v2.14 | `BlockVerse_ResourcePack_v2.14.zip` (989.9 KB) |
 | 2026-12-26 10:36:08 | [`v3.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.0) | Valoria Faction Resource Pack v3.0 | `Valoria_ResourcePack_v3.0.zip` (995.1 KB) |
+| 2026-12-26 11:14:21 | [`v3.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.1) | Valoria Faction Resource Pack v3.1 | `Valoria_ResourcePack_v3.1.zip` (1002.8 KB) |
