@@ -73,3 +73,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-26 10:36:08 | [`v3.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.0) | Valoria Faction Resource Pack v3.0 | `Valoria_ResourcePack_v3.0.zip` (995.1 KB) |
 | 2026-12-26 11:14:21 | [`v3.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.1) | Valoria Faction Resource Pack v3.1 | `Valoria_ResourcePack_v3.1.zip` (1002.8 KB) |
 | 2026-12-26 11:54:59 | [`v3.2`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.2) | Valoria Faction Resource Pack v3.2 | `Valoria_ResourcePack_v3.2.zip` (1.06 MB) |
+| 2026-12-26 15:31:54 | [`v3.3.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.3.0) | Valoria Resource Pack v3.3.0 (War Banner Animated Icon) | `Valoria_ResourcePack_v3.3.zip` (1.08 MB) |
