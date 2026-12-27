@@ -83,3 +83,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-27 09:25:16 | [`v3.9.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.9.0) | Valoria Resource Pack v3.9.0 — Blockbench 3D V2 (18 Weapons & Helms) | `Valoria_ResourcePack_v3.9.zip` (1.69 MB) |
 | 2026-12-27 09:52:55 | [`v3.10.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.10.0) | Valoria Resource Pack v3.10.0 — Complete Blockbench 3D V2 (All 49 Models) | `Valoria_ResourcePack_v3.10.zip` (1.71 MB) |
 | 2026-12-27 10:05:45 | [`v3.10.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.10.1) | Valoria Resource Pack v3.10.1 — 9 Sleek 3D Fishing Rods | `Valoria_ResourcePack_v3.10.1.zip` (1.73 MB) |
+| 2026-12-27 11:21:01 | [`v3.11.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.11.0) | Valoria Resource Pack v3.11.0 — Void Sovereign Armor Overhaul | `Valoria_ResourcePack_v3.11.0.zip` (1.74 MB) |
