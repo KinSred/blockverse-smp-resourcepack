@@ -79,3 +79,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-26 18:16:25 | [`v3.5.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.5.0) | Valoria Resource Pack v3.5.0 (600 Fish + 140 Animated Legendary/Mythic) | `Valoria_ResourcePack_v3.5.zip` (1.64 MB) |
 | 2026-12-27 06:36:06 | [`v3.6.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.6.0) | Valoria Resource Pack v3.6.0 (600 Handcrafted Fish Overhaul) | `Valoria_ResourcePack_v3.6.zip` (1.66 MB) |
 | 2026-12-27 07:45:03 | [`v3.7.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.7.0) | Valoria Resource Pack v3.7.0 — 9 Fishing Rods & 3 Animated Coin Keys | `Valoria_ResourcePack_v3.7.zip` (1.69 MB) |
+| 2026-12-27 08:28:31 | [`v3.8.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.8.0) | Valoria Resource Pack v3.8.0 — Valoria Studio Audio SFX | `Valoria_ResourcePack_v3.8.zip` (1.75 MB) |
