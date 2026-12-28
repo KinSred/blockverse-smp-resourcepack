@@ -99,3 +99,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-28 09:45:10 | [`v3.19.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.19.1) | BlockVerse SMP Resource Pack v3.19.1 | `Valoria_ResourcePack_v3.19.1.zip` (2.22 MB) |
 | 2026-12-28 10:01:27 | [`v3.20.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.20.0) | Valoria Resource Pack v3.20.0 (12 BetterModel Skeletal Rigs) | `Valoria_ResourcePack_v3.20.0.zip` (2.28 MB) |
 | 2026-12-28 11:50:46 | [`v3.21.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.21.0) | Valoria Resource Pack v3.21.0 — 6 Living 3D Pets (/pets) | `Valoria_ResourcePack_v3.21.0.zip` (2.36 MB) |
+| 2026-12-28 12:22:41 | [`v3.22.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.22.0) | Valoria Resource Pack v3.22.0 — 12 Living 3D Pets, 7 Tier VI Skills V2 & Zero-Clip War Banners/Auras | `Valoria_ResourcePack_v3.22.0.zip` (2.41 MB) |
