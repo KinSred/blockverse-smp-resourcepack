@@ -94,3 +94,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-28 07:49:49 | [`v3.16.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.16.0) | Valoria Resource Pack v3.16.0 — 6 Kỹ Năng 3D Vũ Khí Hư Không Bậc VI | `Valoria_ResourcePack_v3.16.0.zip` (2.07 MB) |
 | 2026-12-28 07:58:16 | [`v3.17.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.17.0) | Valoria Resource Pack v3.17.0 — Boss Rồng 2 Phase & Phụ Kiện 3D (/phukien) | `Valoria_ResourcePack_v3.17.0.zip` (2.10 MB) |
 | 2026-12-28 08:49:23 | [`v3.18.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.18.0) | BlockVerse SMP Resource Pack v3.18.0 | `Valoria_ResourcePack_v3.18.0.zip` (2.16 MB) |
+| 2026-12-28 09:09:49 | [`v3.18.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.18.1) | BlockVerse SMP Resource Pack v3.18.1 | `Valoria_ResourcePack_v3.18.1.zip` (2.19 MB) |
