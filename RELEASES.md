@@ -96,3 +96,4 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-28 08:49:23 | [`v3.18.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.18.0) | BlockVerse SMP Resource Pack v3.18.0 | `Valoria_ResourcePack_v3.18.0.zip` (2.16 MB) |
 | 2026-12-28 09:09:49 | [`v3.18.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.18.1) | BlockVerse SMP Resource Pack v3.18.1 | `Valoria_ResourcePack_v3.18.1.zip` (2.19 MB) |
 | 2026-12-28 09:44:25 | [`v3.19.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.19.0) | BlockVerse SMP Resource Pack v3.19.0 | `Valoria_ResourcePack_v3.19.0.zip` (2.19 MB) |
+| 2026-12-28 09:45:10 | [`v3.19.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.19.1) | BlockVerse SMP Resource Pack v3.19.1 | `Valoria_ResourcePack_v3.19.1.zip` (2.22 MB) |
