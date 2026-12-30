@@ -1,3 +1,8 @@
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Binary archives are published via GitHub Releases, not tracked in Git history
+dist/*.zip
+dist/*.mcpack
+dist/kitsue_geyser_bundle/
