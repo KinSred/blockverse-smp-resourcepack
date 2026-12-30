@@ -5,3 +5,4 @@ blockverse-ranks-java.zip | 145956 bytes | SHA1=b3b6a3e1d100af5835a77b2d1802953d
 # Valoria SMP Resource Pack Checksums (Latest Live)
 Valoria_ResourcePack_v3.32.1.zip | 3121539 bytes | SHA1=fc8f5c228ee8c327eefb0866d31f4fa1f6261c7a | SHA256=d43ea63a2f6c1f0a2077c10487db5c517d1d3d50c38efef38c632f235a91b52d | Release=v3.32.1 (2026-12-30)
 Valoria_ResourcePack_v3.33.0.zip | 3134438 bytes | SHA1=9917bcad8578290307a0d0e144d426a72a59460c | SHA256=42c9ee0b9487f65fe566fc480a51e472c7d2759b324c66afda65f8e0ad6ae9d8 | Release=v3.33.0 (2026-12-31)
+Valoria_ResourcePack_v3.34.0.zip | 3203109 bytes | SHA1=01b919d9019e4681af751a3f8ee34bba930d18a3 | SHA256=c6c7497139bbf3d48a100e6847fb58ff9e609162f8ad8be367b384c6a579d24e | Release=v3.34.0 (2026-12-31)
