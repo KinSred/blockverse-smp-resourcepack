@@ -127,3 +127,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 | 2026-12-31 21:40:00 | [`v3.38.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.38.0) | Valoria Resource Pack v3.38.0 — Mở rộng /canh lên 16 màu (+6 đơn sắc gồm Nâu Đất, +2 chuyển sắc Hoàng Hôn & Bắc Cực Quang), giữ nguyên 6 rương 3D & giao diện từ v3.35.1 | `Valoria_ResourcePack_v3.38.0.zip` (3.14 MB) |
 | 2026-12-31 23:28:00 | [`v3.39.0`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.39.0) | Valoria Resource Pack v3.39.0 — 5 Chiến Kì Bang Hội 3D v4 cao tầng (2.9b→4.0b→5.0b, lá cờ liền mạch + hiệu ứng gió, +0 px² atlas) | `Valoria_ResourcePack_v3.39.0.zip` (3.20 MB) |
 | 2026-12-31 23:54:00 | [`v3.39.1`](https://github.com/KinSred/blockverse-smp-resourcepack/releases/tag/v3.39.1) | Valoria Resource Pack v3.39.1 — Nâng chuẩn `pack_format: 64` cho Paper 1.21.8 trên nền v3.39.0 (giữ nguyên 100% 5 Chiến Kì 3D v4, 16 Cánh Thời Trang & 6 Rương 3D) | `Valoria_ResourcePack_v3.39.1.zip` (3.20 MB) |
+## v3.40.0 (2027-01-01)
+- Gộp MythicArmors 5.13.4 **Long Giáp Hư Không (Bậc VI)** 3D Core Shader (4 mảnh + emissive _e + shader overlay 1.21.6–26.2).
+- Nâng pack_format: 64 (MC 1.21.8).
+- Size: 3,865,491 B | SHA-1: `348824df850b17436f696ba67a5a3f305c639f52`
