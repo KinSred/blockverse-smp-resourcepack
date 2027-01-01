@@ -131,3 +131,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Gộp MythicArmors 5.13.4 **Long Giáp Hư Không (Bậc VI)** 3D Core Shader (4 mảnh + emissive _e + shader overlay 1.21.6–26.2).
 - Nâng pack_format: 64 (MC 1.21.8).
 - Size: 3,865,491 B | SHA-1: `348824df850b17436f696ba67a5a3f305c639f52`
+
+## v3.41.0 (2027-01-01)
+- Bộ 11 icon 16x16 Vanilla+ thiết kế riêng cho /xpshop 54 ô.
+- Size: `3874666 B` | SHA-1: `379b89bb49b94f329aa5e751d8ede959db199897`
