@@ -139,3 +139,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.42.0 (2027-01-01)
 - Bộ 5 giao diện /shop Spectra Việt hóa (CỬA HÀNG, VALORIA, -25%, MỞ, MUA STACK, HỦY, XÁC NHẬN?, OK) qua font bitmap \uE900–\uE904.
 - Size: `3911606 B` | SHA-1: `0fbde1f9bccc143b77b68139a051acc33982bedd`
+
+## v3.43.0 (2027-01-01)
+- Trọn bộ **13 giao diện GUI custom Việt hóa** chuẩn lưới `18×18px` (`/menu`, `/kits`, `/xpshop`, `/tinhluyen`, `/bua`, `/soca`, `/cancau`, `/rank`, `/keys`, `/choden`, `/canh`, `/hopdong`, `/ah`) qua font bitmap `\uE905–\uE911` (0 tốn Block/Item Atlas FPS).
+- Size: `4266050 B` | SHA-1: `52c6250c11ba771fb808b9ccae963314025ca761`
