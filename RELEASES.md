@@ -135,3 +135,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.41.0 (2027-01-01)
 - Bộ 11 icon 16x16 Vanilla+ thiết kế riêng cho /xpshop 54 ô.
 - Size: `3874666 B` | SHA-1: `379b89bb49b94f329aa5e751d8ede959db199897`
+
+## v3.42.0 (2027-01-01)
+- Bộ 5 giao diện /shop Spectra Việt hóa (CỬA HÀNG, VALORIA, -25%, MỞ, MUA STACK, HỦY, XÁC NHẬN?, OK) qua font bitmap \uE900–\uE904.
+- Size: `3911606 B` | SHA-1: `0fbde1f9bccc143b77b68139a051acc33982bedd`
