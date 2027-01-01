@@ -143,3 +143,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.43.0 (2027-01-01)
 - Trọn bộ **13 giao diện GUI custom Việt hóa** chuẩn lưới `18×18px` (`/menu`, `/kits`, `/xpshop`, `/tinhluyen`, `/bua`, `/soca`, `/cancau`, `/rank`, `/keys`, `/choden`, `/canh`, `/hopdong`, `/ah`) qua font bitmap `\uE905–\uE911` (0 tốn Block/Item Atlas FPS).
 - Size: `4266050 B` | SHA-1: `52c6250c11ba771fb808b9ccae963314025ca761`
+
+## v3.44.0 (2027-01-01)
+- Hoàn tất **100% 13/13 GUI custom Valoria**: thay thế bản chuẩn đúng số hàng cho `/cancau` (`180×142`, 6 hàng), `/tinhluyen` (`180×124`, 5 hàng), `/choden` (`180×124`, 5 hàng), và `/hopdong` (`256×256`, 5 hàng).
+- Size: `4296433 B` | SHA-1: `4b134e6e4f67edee5408a500c371c408721b653a`
