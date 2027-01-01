@@ -147,3 +147,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.44.0 (2027-01-01)
 - Hoàn tất **100% 13/13 GUI custom Valoria**: thay thế bản chuẩn đúng số hàng cho `/cancau` (`180×142`, 6 hàng), `/tinhluyen` (`180×124`, 5 hàng), `/choden` (`180×124`, 5 hàng), và `/hopdong` (`256×256`, 5 hàng).
 - Size: `4296433 B` | SHA-1: `4b134e6e4f67edee5408a500c371c408721b653a`
+
+## v3.45.0 (2027-01-01)
+- Cắt gọn đáy toàn bộ GUI custom `256×256` (không còn che chữ `Inventory`), lau sạch chữ AI thừa trên `/xpshop`, `/soca`, `/keys`, `/bua`, sửa dấu tiếng Việt (`PHƯỜNG BÙA`, `XƯỞNG CẦN CÂU`, `SỔ CÁ`), thay mới nền `/cancau` (`\uE802` `180×142`), và thu gọn hàng trống cho `/menu` (4 hàng), `/xpshop` (5 hàng), `/rank` (4 hàng).
+- Size: `4285253 B` | SHA-1: `3f7804c737c5d3019acf9fe06d0f4fd5d9ddab53`
