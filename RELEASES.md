@@ -151,3 +151,10 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.45.0 (2027-01-01)
 - Cắt gọn đáy toàn bộ GUI custom `256×256` (không còn che chữ `Inventory`), lau sạch chữ AI thừa trên `/xpshop`, `/soca`, `/keys`, `/bua`, sửa dấu tiếng Việt (`PHƯỜNG BÙA`, `XƯỞNG CẦN CÂU`, `SỔ CÁ`), thay mới nền `/cancau` (`\uE802` `180×142`), và thu gọn hàng trống cho `/menu` (4 hàng), `/xpshop` (5 hàng), `/rank` (4 hàng).
 - Size: `4285253 B` | SHA-1: `3f7804c737c5d3019acf9fe06d0f4fd5d9ddab53`
+
+## v3.46.0 (2027-01-02)
+- Trimmed 5 Spectra /shop overlays (uncovered Inventory label).
+- Added 9-column shop frame (\uE912) for all 18 EconomyShopGUI categories.
+- Added 7 custom Valoria GUIs: /banca (\uE913), /moicau (\uE914), /daily (\uE915), /pv (\uE916), /hopthu (\uE917), /coinshop (\uE918), /napxu (\uE919).
+- SHA-1: `e29ec9531dacee063f4931bd324bcddb4cf626f7` | Size: 4468641 bytes
+
