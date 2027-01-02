@@ -158,3 +158,9 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Added 7 custom Valoria GUIs: /banca (\uE913), /moicau (\uE914), /daily (\uE915), /pv (\uE916), /hopthu (\uE917), /coinshop (\uE918), /napxu (\uE919).
 - SHA-1: `e29ec9531dacee063f4931bd324bcddb4cf626f7` | Size: 4468641 bytes
 
+
+## v3.46.1 (2027-01-02)
+- Fixed Draw-Text top-row pixel corruption across 7 new GUIs (/banca, /moicau, /daily, /pv, /hopthu, /coinshop, /napxu).
+- Unified /banca & /moicau ('BẾP NGƯ ÔNG') sandy dock palette with /soca.
+- SHA-1: `bb573b73e42693dafb7d9ee3795c6c9ed34c5a5c` | Size: 4461093 bytes
+
