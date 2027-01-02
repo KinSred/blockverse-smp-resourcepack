@@ -164,3 +164,9 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Unified /banca & /moicau ('BẾP NGƯ ÔNG') sandy dock palette with /soca.
 - SHA-1: `bb573b73e42693dafb7d9ee3795c6c9ed34c5a5c` | Size: 4461093 bytes
 
+
+## v3.47.0 (2027-01-02)
+- Added animated 8-frame /rtp world cards (rtp_overworld_anim, rtp_nether_anim, rtp_end_locked_anim, rtp_end_open_anim).
+- Added 6 animated 8-frame /warp landmark icons + custom gui_warps.png (\uE91A).
+- SHA-1: `4603f5ba388f60e7d3c1188110c0cb3d0cc08130` | Size: 4497019 bytes
+
