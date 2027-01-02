@@ -195,3 +195,8 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Rebuild /rtp 4 animated cards (48x384) directly from original hand-drawn portals with swirling energy, lava ripples, sun pulse & padlock glint (scale 3.0x fits cleanly inside 1px borders).
 - Rebuild /warp 6 animated icons (16x128) directly from handcrafted 16x16 art (scale 1.0x) and refine gui_warps.png ribbon title.
 - Size: 4629807 B | SHA-1: `94b11b5ecf498ad742d0fff1b58ddf4a7d29f6b1` | SHA-256: `ceee9974f1948057003efbabd4ee29a57b025e1630fcd7dc00683f275ab88a14`
+
+## v3.50.0 (2027-01-02)
+- Redesign all 5 Tier IV-VI 3D MythicArmors sets (Hanh Gia Dien Da IV, Tho Lo Hac Nham IV, Ve Si Tuan Dem IV, Vuong Giap Ky Nguyen V, Long Giap Hu Khong VI) with Nano Banana pixel art + minimalist Blockbench rigs (head textures cropped 256x128 for 2048x2048 Atlas budget, 2D GUI / 3D worn split).
+- Add 3 zero-CMD-shift BetterModel rigs (zzz_armor_long_giap_ring, zzz_armor_vuong_giap_halo, zzz_cos_sniffer_cloak) and 4 pure-cosmetic SnifferCosmetics_1.4 items (cos_sniffer_crown, cos_sniffer_cloak, cos_sniffer_sword, cos_sniffer_staff).
+- Size: 6206985 B | SHA-1: `f710f726b3c6680b9781419a532022db4969db1f` | SHA-256: `8252d0a42b18e5a9a6e7c1fee91ab924af37f85b3b3e109faaac446a2c7023ad`
