@@ -36,3 +36,6 @@ v3.48.2 | Valoria_ResourcePack_v3.48.2.zip | 4611371 B | sha1:18e8478e413af243f2
 v3.49.0 | Valoria_ResourcePack_v3.49.0.zip | 4629807 B | sha1:94b11b5ecf498ad742d0fff1b58ddf4a7d29f6b1 | sha256:ceee9974f1948057003efbabd4ee29a57b025e1630fcd7dc00683f275ab88a14
 
 v3.50.0 | Valoria_ResourcePack_v3.50.0.zip | 6206985 B | sha1:f710f726b3c6680b9781419a532022db4969db1f | sha256:8252d0a42b18e5a9a6e7c1fee91ab924af37f85b3b3e109faaac446a2c7023ad
+
+
+v3.51.0 | Valoria_ResourcePack_v3.51.0.zip | 6217246 B | sha1:065c5ca74b4ee60d7be77c529b0da97106ad3342 | sha256:7e1d61b1b1e55ebfd876d6dc0ff620b6a880131df7a611f678776a9033811491
