@@ -186,3 +186,7 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Merge 19 missing GenBucket files from rp_v3462_work (6x gb_* items/models/textures + gui_genbucket.png).
 - Restore U+E91A -> gui_genbucket.png (matches ValoriaGenBuckets v2.0.0) and move gui_warps.png (/warp) to U+E91F.
 - Size: 4626027 B | SHA-1: `7dff148c794c2368dbfd5e44300712d489d5064b` | SHA-256: `d1269b985851323d73d8f8b6daa69a19bb654b76f3b04664da56b0c7e218752e`
+
+## v3.48.2
+- Resize 7 BetterModel skill_*_6 textures (256x256 -> 128x128) to keep Block/Item Atlas well under 2048x2048 (atlasArea: 3,508,736 -> 3,164,672 px2).
+- Size: 4611371 B | SHA-1: `18e8478e413af243f2bdbb0b53f307bdb7e8ad5f` | SHA-256: `4645f6a4e9d4b12c3c3c4cbbdb5b2f5309c0d715fd8891f63618f3acdbf9e2e4`
