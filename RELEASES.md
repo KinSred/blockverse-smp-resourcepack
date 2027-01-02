@@ -190,3 +190,8 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 ## v3.48.2
 - Resize 7 BetterModel skill_*_6 textures (256x256 -> 128x128) to keep Block/Item Atlas well under 2048x2048 (atlasArea: 3,508,736 -> 3,164,672 px2).
 - Size: 4611371 B | SHA-1: `18e8478e413af243f2bdbb0b53f307bdb7e8ad5f` | SHA-256: `4645f6a4e9d4b12c3c3c4cbbdb5b2f5309c0d715fd8891f63618f3acdbf9e2e4`
+
+## v3.49.0
+- Rebuild /rtp 4 animated cards (48x384) directly from original hand-drawn portals with swirling energy, lava ripples, sun pulse & padlock glint (scale 3.0x fits cleanly inside 1px borders).
+- Rebuild /warp 6 animated icons (16x128) directly from handcrafted 16x16 art (scale 1.0x) and refine gui_warps.png ribbon title.
+- Size: 4629807 B | SHA-1: `94b11b5ecf498ad742d0fff1b58ddf4a7d29f6b1` | SHA-256: `ceee9974f1948057003efbabd4ee29a57b025e1630fcd7dc00683f275ab88a14`
