@@ -170,3 +170,8 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Added 6 animated 8-frame /warp landmark icons + custom gui_warps.png (\uE91A).
 - SHA-1: `4603f5ba388f60e7d3c1188110c0cb3d0cc08130` | Size: 4497019 bytes
 
+
+## v3.46.2 (2027-01-02)
+- Added GenBucket v2.0 custom 45-slot GUI (\uE91A) + 6 bucket icons (gb_cobble, gb_sand, gb_obsidian, gb_crying, gb_water, gb_patch).
+- SHA-1: `64a297afa974508d2b1f4967b603a3e1360eb51d` | Size: 4490102 bytes
+
