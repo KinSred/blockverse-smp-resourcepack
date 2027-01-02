@@ -175,3 +175,9 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Added GenBucket v2.0 custom 45-slot GUI (\uE91A) + 6 bucket icons (gb_cobble, gb_sand, gb_obsidian, gb_crying, gb_water, gb_patch).
 - SHA-1: `64a297afa974508d2b1f4967b603a3e1360eb51d` | Size: 4490102 bytes
 
+
+## v3.48.0 (2027-01-02)
+- Added 4 animated custom GUIs: /suachua (\uE91B), /thuvien (\uE91C), /pet (\uE91D), /cochien (\uE91E).
+- Added 5 animated 8-frame icons (gui_repair_anim, gui_codex_book_anim, gui_codex_star_anim, gui_pet_star_anim, gui_banner_anim).
+- SHA-1: `1749cb1f8a53f06edc399d729648705b93fbcaaa` | Size: 4596089 bytes
+

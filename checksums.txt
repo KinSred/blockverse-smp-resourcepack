@@ -27,3 +27,4 @@ v3.46.0  Valoria_ResourcePack_v3.46.0.zip  size=4468641  sha1=e29ec9531dacee063f
 v3.46.1  Valoria_ResourcePack_v3.46.1.zip  size=4461093  sha1=bb573b73e42693dafb7d9ee3795c6c9ed34c5a5c  sha256=5993a5247949bd5550e0fe810f8b2729d0a6e48534715c6b2bbce14346563af5
 v3.47.0  Valoria_ResourcePack_v3.47.0.zip  size=4497019  sha1=4603f5ba388f60e7d3c1188110c0cb3d0cc08130  sha256=c0c1dd3489ea163e48234a4b6261e4df829f64d7a28a02e04b772e86e8056d15
 v3.46.2  Valoria_ResourcePack_v3.46.2.zip  size=4490102  sha1=64a297afa974508d2b1f4967b603a3e1360eb51d  sha256=b791e09aee2f38e7fd2bdb46b9bbe9d4becdadb6a4db8c23b1ea94acfaa30464
+v3.48.0  Valoria_ResourcePack_v3.48.0.zip  size=4596089  sha1=1749cb1f8a53f06edc399d729648705b93fbcaaa  sha256=fc297c4632065aad2b589a42b122f4098a59e6400eeda42af9d7c36b4be51f0e
