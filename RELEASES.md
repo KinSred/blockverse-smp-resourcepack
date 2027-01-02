@@ -181,3 +181,8 @@ Lịch sử ghi nhận toàn bộ các bản phát hành Resource Pack từ GitH
 - Added 5 animated 8-frame icons (gui_repair_anim, gui_codex_book_anim, gui_codex_star_anim, gui_pet_star_anim, gui_banner_anim).
 - SHA-1: `1749cb1f8a53f06edc399d729648705b93fbcaaa` | Size: 4596089 bytes
 
+
+## v3.48.1
+- Merge 19 missing GenBucket files from rp_v3462_work (6x gb_* items/models/textures + gui_genbucket.png).
+- Restore U+E91A -> gui_genbucket.png (matches ValoriaGenBuckets v2.0.0) and move gui_warps.png (/warp) to U+E91F.
+- Size: 4626027 B | SHA-1: `7dff148c794c2368dbfd5e44300712d489d5064b` | SHA-256: `d1269b985851323d73d8f8b6daa69a19bb654b76f3b04664da56b0c7e218752e`
